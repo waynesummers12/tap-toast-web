@@ -27,7 +27,11 @@ export const metadata: Metadata = {
   description: "Mobile bar service for weddings, parties, and private events.",
   icons: {
     icon: [
-      { url: "/favicon-v2.png", sizes: "any", type: "image/png" }
+      { url: "/favicon-v3-16.png", sizes: "16x16", type: "image/png" },
+      { url: "/favicon-v3-32.png", sizes: "32x32", type: "image/png" },
+      { url: "/favicon-v3-48.png", sizes: "48x48", type: "image/png" },
+      { url: "/favicon-v3-96.png", sizes: "96x96", type: "image/png" },
+      { url: "/favicon-v3.svg", sizes: "any", type: "image/svg+xml" }
     ],
     apple: "/apple-touch-icon.png"
   },
